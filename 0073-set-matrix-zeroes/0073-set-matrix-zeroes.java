@@ -1,32 +1,51 @@
 class Solution {
     public void setZeroes(int[][] matrix) {
-        int [][] mat = new int [matrix.length][matrix[0].length];
-        for(int i =0;i<matrix.length;i++){
-            for(int j = 0;j<matrix[0].length;j++){
-                mat[i][j] = matrix[i][j];
-                
+        boolean fcz = false;
+        boolean frz = false;
+        int c = matrix[0].length;
+        int r = matrix.length;
+        for(int i=0; i<c;i++){
+            if(matrix[0][i]==0){
+                frz=true;
             }
         }
-        for(int i =0;i<matrix.length;i++){
-            for(int j = 0;j<matrix[0].length;j++){
+        for(int i=0; i<r;i++){
+            if(matrix[i][0]==0){
+                fcz=true;
+            }
+        }
+        for(int i=1;i<r;i++){
+            for(int j=1;j<c;j++){
                 if(matrix[i][j]==0){
-                    matrixsetzero(i,j,mat);
+                    matrix[0][j]=0;
+                    matrix[i][0]=0;
                 }
             }
         }
-        for(int i =0;i<matrix.length;i++){
-            for(int j = 0;j<matrix[0].length;j++){
-                matrix[i][j] = mat[i][j];
-                
+        for(int i=1;i<r;i++){
+            for(int j=1;j<c;j++){
+                if(matrix[0][j]==0){
+                    matrix[i][j]=0;
+                }
             }
         }
-    }
-    public void matrixsetzero(int r, int c, int[][] ans){
-        for(int i = 0; i< ans.length;i++){
-            ans[i][c] = 0;
+        for(int i=1;i<r;i++){
+            for(int j=1;j<c;j++){
+                if(matrix[i][0]==0){
+                    matrix[i][j]=0;
+                }
+            }
         }
-        for(int i = 0; i< ans[0].length; i++){
-            ans[r][i] = 0;
+        if (frz) {
+            for (int j = 0; j < c; j++) {
+                matrix[0][j] = 0;
+            }
         }
+        if (fcz) {
+            for (int i = 0; i < r; i++) {
+                matrix[i][0] = 0;
+            }
+        }
+
     }
 }
