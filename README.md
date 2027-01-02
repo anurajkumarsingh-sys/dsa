@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [1021-remove-outermost-parentheses](https://github.com/anurajkumarsingh-sys/dsa/tree/master/1021-remove-outermost-parentheses) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/anurajkumarsingh-sys/dsa/tree/master/0387-first-unique-character-in-a-string) |
